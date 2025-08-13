@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap');
+
+:root {
+  --font-base: 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+
+  /* Text */
+  --color-text: #111111;
+  --color-subtext: #70737A;
+  --color-title: #222426;
+
+  /* Lines / Surfaces */
+  --color-border: #E6E8EB;
+  --color-bg: #FFFFFF;
+  --color-surface-muted: #FAFAFB;
+
+  /* Chips */
+  --color-chip-bg: #F2F3F5;
+  --color-chip-text: #5B6066;
+  --color-chip-active-bg: #FFE8E1;
+  --color-chip-active-text: #C03913;
+
+  /* Accents */
+  --color-counter: #FF3B30;
+  --color-cta: #FF5A1F;
+  --color-cta-hover: #E34F1B;
+  --color-cta-disabled: #FFC2AA;
+
+  /* Misc */
+  --color-separator-dot: #D0D5DA;
+  --shadow-cta: 0 4px 10px rgba(255, 90, 31, 0.35);
+}

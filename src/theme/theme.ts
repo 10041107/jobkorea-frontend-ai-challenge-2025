@@ -1,0 +1,20 @@
+export const theme = {
+  fontFamily: "var(--font-base)",
+  text: "var(--color-text)",
+  subtext: "var(--color-subtext)",
+  title: "var(--color-title)",
+  border: "var(--color-border)",
+  bg: "var(--color-bg)",
+  surfaceMuted: "var(--color-surface-muted)",
+  chipBg: "var(--color-chip-bg)",
+  chipText: "var(--color-chip-text)",
+  chipActiveBg: "var(--color-chip-active-bg)",
+  chipActiveText: "var(--color-chip-active-text)",
+  counter: "var(--color-counter)",
+  cta: "var(--color-cta)",
+  ctaHover: "var(--color-cta-hover)",
+  ctaDisabled: "var(--color-cta-disabled)",
+  separatorDot: "var(--color-separator-dot)",
+  shadowCta: "var(--shadow-cta)",
+};
+export type Theme = typeof theme;
