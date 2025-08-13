@@ -1,69 +1,50 @@
-# React + TypeScript + Vite
+# 잡코리아 × 알바몬 AI CHALLENGE 2025 - Front-End
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> **React + 생성형 AI로 구현하는 "알바몬 검색조건설정" 모바일 웹**
+>
+> 실무 프로젝트 분석부터 설계, 구현, AI 협업까지 전 과정을 경험하는 프론트엔드 챌린지!
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 📌 대회 개요
+- **주제**: 알바몬 '검색조건설정' 모바일 페이지 구현 (React + 생성형 AI)
+- **목표**: UI/UX 분석, 컴포넌트 설계, AI 협업, 상태 관리, 모바일 최적화
+- **기간**: 2025.07.31 ~ 2025.08.24 24:00
+- **제출물**: 구현 코드, README, AI 협업 기록, 규칙 파일
+- **주최**: 잡코리아 × 알바몬
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🎯 미션
+1. **React 기반 환경 구축**
+   - 타입스크립트 권장
+   - 상태관리 라이브러리 자유 선택 (Zustand, Recoil, Redux 등)
+2. **AI IDE 규칙 파일 작성 및 적용**
+   - 예시: `.cursor/rules`, `.claude/settings.json`, `copilot-instructions.md`
+3. **UI 구현**
+   - 알바몬 검색조건설정 페이지 모바일 버전
+   - 기능: 조건 선택, 초기화, 인터랙션 처리
+4. **AI 협업 과정 기록**
+   - 문제 분석, 코드 리뷰, 프롬프트 설계, 오류 수정 과정
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+---
 
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
+## 📊 요구사항 상세
+### 분석
+- 참고 URL: [알바몬 검색조건설정 모바일 페이지](https://m.albamon.com/jobs/search/detail-conditions)
+- 주요 기능 파악
+  - **근무지역** 선택
+  - **업직종** 선택
+  - **근무기간** / **요일** 설정
+  - 조건 초기화 기능
+- 사용자 플로우 설계
+  - 조건 선택 → 필터 적용 → 검색 → 초기화
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+### 개발
+- 반응형 & 모바일 퍼스트 디자인
+- 상태 관리
+- 컴포넌트 단위 설계
+- 생성형 AI 활용 (코드 생성, 리뷰, 리팩토링, UI 아이디어)
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+### AI/IDE 세팅
+- AI와의 주요 대화 캡처
